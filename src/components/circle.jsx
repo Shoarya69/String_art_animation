@@ -27,7 +27,7 @@ export default function StringArtCanvas({
 
   // Lines state
   const [lines, setLines] = useState([]);
-  const [color, setColor] = useState("#ffffff");
+  const [color, setColor] = useState("#000000");
   const [bgcolor, setbgColor] = useState("#ffffff");
 
   const [thikness,setThikness] = useState(0.5);
